@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Student Registration</h2>
+        <form id="registrationForm">
+            <div class="input-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name">
+            </div>
+
+            <div class="input-group">
+                <label for="age">Age (18-60)</label>
+                <input type="number" id="age" placeholder="Enter age">
+            </div>
+
+            <div class="input-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="example@mail.com">
+            </div>
+
+            <div class="input-group">
+                <label>Gender</label>
+                <div class="radio-group">
+                    <input type="radio" name="gender" value="Male" id="male"> <label for="male">Male</label>
+                    <input type="radio" name="gender" value="Female" id="female"> <label for="female">Female</label>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label>Courses</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="course" value="HTML"> HTML</label>
+                    <label><input type="checkbox" name="course" value="CSS"> CSS</label>
+                    <label><input type="checkbox" name="course" value="JavaScript"> JavaScript</label>
+                </div>
+            </div>
+
+            <button type="submit" id="submitBtn">Register Student</button>
+        </form>
+
+        <hr>
+        
+        <div id="displayArea">
+            <h3>Registered Students</h3>
+            <div id="studentsList"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
